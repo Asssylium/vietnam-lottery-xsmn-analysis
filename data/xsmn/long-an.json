@@ -12094,5 +12094,29 @@
     "prize6_3":"7879",
     "prize7":"988",
     "prize8":"53"
+  },
+  {
+    "region":"xsmn",
+    "province":"Long An",
+    "province_slug":"long-an",
+    "date":"2026-11-28",
+    "special":"762287",
+    "prize1":"73640",
+    "prize2":"70829",
+    "prize3_1":"54239",
+    "prize3_2":"52834",
+    "prize4_1":"12992",
+    "prize4_2":"50568",
+    "prize4_3":"70036",
+    "prize4_4":"54183",
+    "prize4_5":"89389",
+    "prize4_6":"24129",
+    "prize4_7":"04311",
+    "prize5":"6294",
+    "prize6_1":"9705",
+    "prize6_2":"1154",
+    "prize6_3":"7292",
+    "prize7":"062",
+    "prize8":"54"
   }
 ]

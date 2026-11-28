@@ -12094,5 +12094,29 @@
     "prize6_3":"3746",
     "prize7":"888",
     "prize8":"44"
+  },
+  {
+    "region":"xsmn",
+    "province":"Hậu Giang",
+    "province_slug":"hau-giang",
+    "date":"2026-11-28",
+    "special":"750118",
+    "prize1":"16373",
+    "prize2":"59570",
+    "prize3_1":"15853",
+    "prize3_2":"22535",
+    "prize4_1":"91819",
+    "prize4_2":"95000",
+    "prize4_3":"74253",
+    "prize4_4":"89730",
+    "prize4_5":"40326",
+    "prize4_6":"02864",
+    "prize4_7":"81117",
+    "prize5":"7633",
+    "prize6_1":"1512",
+    "prize6_2":"5918",
+    "prize6_3":"0028",
+    "prize7":"484",
+    "prize8":"52"
   }
 ]

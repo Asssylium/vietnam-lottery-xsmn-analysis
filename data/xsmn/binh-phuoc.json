@@ -12094,5 +12094,29 @@
     "prize6_3":"5820",
     "prize7":"674",
     "prize8":"71"
+  },
+  {
+    "region":"xsmn",
+    "province":"Bình Phước",
+    "province_slug":"binh-phuoc",
+    "date":"2026-11-28",
+    "special":"763246",
+    "prize1":"10558",
+    "prize2":"14299",
+    "prize3_1":"88229",
+    "prize3_2":"04818",
+    "prize4_1":"93283",
+    "prize4_2":"67701",
+    "prize4_3":"57587",
+    "prize4_4":"25297",
+    "prize4_5":"58636",
+    "prize4_6":"06546",
+    "prize4_7":"94900",
+    "prize5":"9941",
+    "prize6_1":"1358",
+    "prize6_2":"7803",
+    "prize6_3":"8298",
+    "prize7":"475",
+    "prize8":"16"
   }
 ]
