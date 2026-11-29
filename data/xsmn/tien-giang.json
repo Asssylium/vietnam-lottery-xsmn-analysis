@@ -12094,5 +12094,29 @@
     "prize6_3":"3921",
     "prize7":"740",
     "prize8":"66"
+  },
+  {
+    "region":"xsmn",
+    "province":"Tiền Giang",
+    "province_slug":"tien-giang",
+    "date":"2026-11-29",
+    "special":"947536",
+    "prize1":"80686",
+    "prize2":"26424",
+    "prize3_1":"37698",
+    "prize3_2":"47997",
+    "prize4_1":"18749",
+    "prize4_2":"31049",
+    "prize4_3":"17530",
+    "prize4_4":"47926",
+    "prize4_5":"78313",
+    "prize4_6":"04812",
+    "prize4_7":"74608",
+    "prize5":"1399",
+    "prize6_1":"7771",
+    "prize6_2":"2491",
+    "prize6_3":"4075",
+    "prize7":"016",
+    "prize8":"53"
   }
 ]
