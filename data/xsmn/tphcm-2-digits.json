@@ -24214,5 +24214,29 @@
     "prize6_3":"73",
     "prize7":"52",
     "prize8":"16"
+  },
+  {
+    "region":"xsmn",
+    "province":"TPHCM",
+    "province_slug":"tphcm",
+    "date":"2026-11-30",
+    "special":"65",
+    "prize1":"46",
+    "prize2":"73",
+    "prize3_1":"22",
+    "prize3_2":"26",
+    "prize4_1":"91",
+    "prize4_2":"12",
+    "prize4_3":"64",
+    "prize4_4":"40",
+    "prize4_5":"22",
+    "prize4_6":"72",
+    "prize4_7":"85",
+    "prize5":"74",
+    "prize6_1":"91",
+    "prize6_2":"67",
+    "prize6_3":"38",
+    "prize7":"58",
+    "prize8":"50"
   }
 ]

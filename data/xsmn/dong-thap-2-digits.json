@@ -12094,5 +12094,29 @@
     "prize6_3":"59",
     "prize7":"00",
     "prize8":"85"
+  },
+  {
+    "region":"xsmn",
+    "province":"Đồng Tháp",
+    "province_slug":"dong-thap",
+    "date":"2026-11-30",
+    "special":"87",
+    "prize1":"54",
+    "prize2":"94",
+    "prize3_1":"14",
+    "prize3_2":"29",
+    "prize4_1":"38",
+    "prize4_2":"18",
+    "prize4_3":"25",
+    "prize4_4":"41",
+    "prize4_5":"77",
+    "prize4_6":"19",
+    "prize4_7":"75",
+    "prize5":"70",
+    "prize6_1":"50",
+    "prize6_2":"33",
+    "prize6_3":"36",
+    "prize7":"95",
+    "prize8":"51"
   }
 ]
