@@ -12094,5 +12094,29 @@
     "prize6_3":"7914",
     "prize7":"753",
     "prize8":"61"
+  },
+  {
+    "region":"xsmn",
+    "province":"Bến Tre",
+    "province_slug":"ben-tre",
+    "date":"2026-12-01",
+    "special":"138759",
+    "prize1":"69475",
+    "prize2":"87878",
+    "prize3_1":"93790",
+    "prize3_2":"96032",
+    "prize4_1":"71709",
+    "prize4_2":"89454",
+    "prize4_3":"31895",
+    "prize4_4":"50854",
+    "prize4_5":"47031",
+    "prize4_6":"64593",
+    "prize4_7":"60611",
+    "prize5":"9793",
+    "prize6_1":"5375",
+    "prize6_2":"7633",
+    "prize6_3":"8701",
+    "prize7":"768",
+    "prize8":"29"
   }
 ]
