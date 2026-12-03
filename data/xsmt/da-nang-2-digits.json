@@ -24814,5 +24814,29 @@
     "prize6_3":"13",
     "prize7":"93",
     "prize8":"43"
+  },
+  {
+    "region":"xsmt",
+    "province":"Đà Nẵng",
+    "province_slug":"da-nang",
+    "date":"2026-12-02",
+    "special":"20",
+    "prize1":"96",
+    "prize2":"71",
+    "prize3_1":"60",
+    "prize3_2":"15",
+    "prize4_1":"16",
+    "prize4_2":"70",
+    "prize4_3":"67",
+    "prize4_4":"24",
+    "prize4_5":"56",
+    "prize4_6":"23",
+    "prize4_7":"14",
+    "prize5":"05",
+    "prize6_1":"09",
+    "prize6_2":"67",
+    "prize6_3":"62",
+    "prize7":"32",
+    "prize8":"03"
   }
 ]

@@ -12094,5 +12094,29 @@
     "prize6_3":"95",
     "prize7":"86",
     "prize8":"80"
+  },
+  {
+    "region":"xsmn",
+    "province":"Cần Thơ",
+    "province_slug":"can-tho",
+    "date":"2026-12-02",
+    "special":"72",
+    "prize1":"03",
+    "prize2":"82",
+    "prize3_1":"34",
+    "prize3_2":"49",
+    "prize4_1":"10",
+    "prize4_2":"31",
+    "prize4_3":"92",
+    "prize4_4":"12",
+    "prize4_5":"90",
+    "prize4_6":"76",
+    "prize4_7":"30",
+    "prize5":"09",
+    "prize6_1":"54",
+    "prize6_2":"56",
+    "prize6_3":"07",
+    "prize7":"24",
+    "prize8":"44"
   }
 ]

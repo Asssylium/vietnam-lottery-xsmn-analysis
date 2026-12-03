@@ -12118,5 +12118,29 @@
     "prize6_3":"6977",
     "prize7":"088",
     "prize8":"22"
+  },
+  {
+    "region":"xsmn",
+    "province":"Tây Ninh",
+    "province_slug":"tay-ninh",
+    "date":"2026-12-03",
+    "special":"940053",
+    "prize1":"74292",
+    "prize2":"20456",
+    "prize3_1":"12282",
+    "prize3_2":"22297",
+    "prize4_1":"75108",
+    "prize4_2":"99080",
+    "prize4_3":"27750",
+    "prize4_4":"68634",
+    "prize4_5":"95201",
+    "prize4_6":"27207",
+    "prize4_7":"78147",
+    "prize5":"5494",
+    "prize6_1":"3443",
+    "prize6_2":"8408",
+    "prize6_3":"9647",
+    "prize7":"130",
+    "prize8":"71"
   }
 ]
