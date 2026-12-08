@@ -12478,5 +12478,29 @@
     "prize6_3":"8826",
     "prize7":"835",
     "prize8":"01"
+  },
+  {
+    "region":"xsmt",
+    "province":"Phú Yên",
+    "province_slug":"phu-yen",
+    "date":"2026-12-07",
+    "special":"961687",
+    "prize1":"53664",
+    "prize2":"28572",
+    "prize3_1":"40522",
+    "prize3_2":"33392",
+    "prize4_1":"00019",
+    "prize4_2":"35552",
+    "prize4_3":"64564",
+    "prize4_4":"37020",
+    "prize4_5":"37089",
+    "prize4_6":"71387",
+    "prize4_7":"46958",
+    "prize5":"0390",
+    "prize6_1":"2546",
+    "prize6_2":"5988",
+    "prize6_3":"8846",
+    "prize7":"168",
+    "prize8":"59"
   }
 ]
