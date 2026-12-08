@@ -12118,5 +12118,29 @@
     "prize6_3":"73",
     "prize7":"84",
     "prize8":"52"
+  },
+  {
+    "region":"xsmn",
+    "province":"Bạc Liêu",
+    "province_slug":"bac-lieu",
+    "date":"2026-12-08",
+    "special":"44",
+    "prize1":"30",
+    "prize2":"57",
+    "prize3_1":"28",
+    "prize3_2":"22",
+    "prize4_1":"82",
+    "prize4_2":"58",
+    "prize4_3":"61",
+    "prize4_4":"01",
+    "prize4_5":"05",
+    "prize4_6":"50",
+    "prize4_7":"62",
+    "prize5":"61",
+    "prize6_1":"44",
+    "prize6_2":"04",
+    "prize6_3":"77",
+    "prize7":"17",
+    "prize8":"59"
   }
 ]

@@ -12118,5 +12118,29 @@
     "prize6_3":"3356",
     "prize7":"447",
     "prize8":"42"
+  },
+  {
+    "region":"xsmn",
+    "province":"Vũng Tàu",
+    "province_slug":"vung-tau",
+    "date":"2026-12-08",
+    "special":"808562",
+    "prize1":"40382",
+    "prize2":"39414",
+    "prize3_1":"64963",
+    "prize3_2":"54678",
+    "prize4_1":"54678",
+    "prize4_2":"28273",
+    "prize4_3":"89712",
+    "prize4_4":"98189",
+    "prize4_5":"45282",
+    "prize4_6":"69973",
+    "prize4_7":"65220",
+    "prize5":"3939",
+    "prize6_1":"9615",
+    "prize6_2":"9668",
+    "prize6_3":"9330",
+    "prize7":"924",
+    "prize8":"20"
   }
 ]
