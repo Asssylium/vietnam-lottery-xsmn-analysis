@@ -12502,5 +12502,29 @@
     "prize6_3":"1307",
     "prize7":"005",
     "prize8":"81"
+  },
+  {
+    "region":"xsmt",
+    "province":"Quảng Bình",
+    "province_slug":"quang-binh",
+    "date":"2026-12-10",
+    "special":"175909",
+    "prize1":"18104",
+    "prize2":"59704",
+    "prize3_1":"40557",
+    "prize3_2":"44621",
+    "prize4_1":"68220",
+    "prize4_2":"80691",
+    "prize4_3":"69120",
+    "prize4_4":"21698",
+    "prize4_5":"16546",
+    "prize4_6":"81295",
+    "prize4_7":"49558",
+    "prize5":"0608",
+    "prize6_1":"7175",
+    "prize6_2":"8520",
+    "prize6_3":"9674",
+    "prize7":"432",
+    "prize8":"68"
   }
 ]
