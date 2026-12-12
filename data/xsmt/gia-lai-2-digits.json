@@ -12526,5 +12526,29 @@
     "prize6_3":"65",
     "prize7":"56",
     "prize8":"32"
+  },
+  {
+    "region":"xsmt",
+    "province":"Gia Lai",
+    "province_slug":"gia-lai",
+    "date":"2026-12-11",
+    "special":"26",
+    "prize1":"60",
+    "prize2":"53",
+    "prize3_1":"08",
+    "prize3_2":"17",
+    "prize4_1":"05",
+    "prize4_2":"41",
+    "prize4_3":"80",
+    "prize4_4":"78",
+    "prize4_5":"11",
+    "prize4_6":"23",
+    "prize4_7":"03",
+    "prize5":"66",
+    "prize6_1":"13",
+    "prize6_2":"90",
+    "prize6_3":"27",
+    "prize7":"22",
+    "prize8":"13"
   }
 ]
