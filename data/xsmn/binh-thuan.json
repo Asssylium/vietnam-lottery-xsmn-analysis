@@ -12166,5 +12166,29 @@
     "prize6_3":"6693",
     "prize7":"812",
     "prize8":"09"
+  },
+  {
+    "region":"xsmn",
+    "province":"Bình Thuận",
+    "province_slug":"binh-thuan",
+    "date":"2026-12-17",
+    "special":"388749",
+    "prize1":"51538",
+    "prize2":"34047",
+    "prize3_1":"24279",
+    "prize3_2":"43840",
+    "prize4_1":"75559",
+    "prize4_2":"86682",
+    "prize4_3":"80404",
+    "prize4_4":"60887",
+    "prize4_5":"86472",
+    "prize4_6":"22636",
+    "prize4_7":"61386",
+    "prize5":"6912",
+    "prize6_1":"3205",
+    "prize6_2":"4461",
+    "prize6_3":"1245",
+    "prize7":"157",
+    "prize8":"44"
   }
 ]

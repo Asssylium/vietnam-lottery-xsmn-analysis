@@ -12526,5 +12526,29 @@
     "prize6_3":"5483",
     "prize7":"852",
     "prize8":"73"
+  },
+  {
+    "region":"xsmt",
+    "province":"Bình Định",
+    "province_slug":"binh-dinh",
+    "date":"2026-12-17",
+    "special":"443472",
+    "prize1":"93047",
+    "prize2":"39841",
+    "prize3_1":"01384",
+    "prize3_2":"58966",
+    "prize4_1":"52590",
+    "prize4_2":"21154",
+    "prize4_3":"48714",
+    "prize4_4":"16462",
+    "prize4_5":"12471",
+    "prize4_6":"41540",
+    "prize4_7":"06662",
+    "prize5":"0956",
+    "prize6_1":"4712",
+    "prize6_2":"5926",
+    "prize6_3":"4970",
+    "prize7":"444",
+    "prize8":"23"
   }
 ]
