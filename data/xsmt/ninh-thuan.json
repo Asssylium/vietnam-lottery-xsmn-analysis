@@ -12526,5 +12526,29 @@
     "prize6_3":"3311",
     "prize7":"061",
     "prize8":"87"
+  },
+  {
+    "region":"xsmt",
+    "province":"Ninh Thuận",
+    "province_slug":"ninh-thuan",
+    "date":"2026-12-18",
+    "special":"536036",
+    "prize1":"40530",
+    "prize2":"98853",
+    "prize3_1":"18788",
+    "prize3_2":"59499",
+    "prize4_1":"91280",
+    "prize4_2":"71697",
+    "prize4_3":"58523",
+    "prize4_4":"68263",
+    "prize4_5":"63829",
+    "prize4_6":"08616",
+    "prize4_7":"94837",
+    "prize5":"4751",
+    "prize6_1":"8861",
+    "prize6_2":"5993",
+    "prize6_3":"2494",
+    "prize7":"215",
+    "prize8":"92"
   }
 ]
