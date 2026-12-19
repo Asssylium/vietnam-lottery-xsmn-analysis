@@ -12502,5 +12502,29 @@
     "prize6_3":"0510",
     "prize7":"508",
     "prize8":"65"
+  },
+  {
+    "region":"xsmt",
+    "province":"Đắk Nông",
+    "province_slug":"dak-nong",
+    "date":"2026-12-19",
+    "special":"850515",
+    "prize1":"91472",
+    "prize2":"20042",
+    "prize3_1":"68621",
+    "prize3_2":"39957",
+    "prize4_1":"19992",
+    "prize4_2":"06892",
+    "prize4_3":"88784",
+    "prize4_4":"29361",
+    "prize4_5":"58033",
+    "prize4_6":"89673",
+    "prize4_7":"51735",
+    "prize5":"1286",
+    "prize6_1":"0529",
+    "prize6_2":"4438",
+    "prize6_3":"8779",
+    "prize7":"239",
+    "prize8":"11"
   }
 ]

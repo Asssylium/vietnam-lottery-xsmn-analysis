@@ -24334,5 +24334,29 @@
     "prize6_3":"9023",
     "prize7":"864",
     "prize8":"37"
+  },
+  {
+    "region":"xsmn",
+    "province":"TPHCM",
+    "province_slug":"tphcm",
+    "date":"2026-12-19",
+    "special":"632779",
+    "prize1":"41703",
+    "prize2":"41407",
+    "prize3_1":"47217",
+    "prize3_2":"95461",
+    "prize4_1":"57943",
+    "prize4_2":"54883",
+    "prize4_3":"18229",
+    "prize4_4":"58935",
+    "prize4_5":"07737",
+    "prize4_6":"63119",
+    "prize4_7":"70298",
+    "prize5":"8140",
+    "prize6_1":"5350",
+    "prize6_2":"5224",
+    "prize6_3":"9769",
+    "prize7":"097",
+    "prize8":"84"
   }
 ]
