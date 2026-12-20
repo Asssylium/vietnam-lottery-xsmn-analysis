@@ -12502,5 +12502,29 @@
     "prize6_3":"70",
     "prize7":"40",
     "prize8":"35"
+  },
+  {
+    "region":"xsmt",
+    "province":"Kon Tum",
+    "province_slug":"kon-tum",
+    "date":"2026-12-20",
+    "special":"12",
+    "prize1":"58",
+    "prize2":"98",
+    "prize3_1":"46",
+    "prize3_2":"81",
+    "prize4_1":"88",
+    "prize4_2":"62",
+    "prize4_3":"04",
+    "prize4_4":"48",
+    "prize4_5":"47",
+    "prize4_6":"23",
+    "prize4_7":"74",
+    "prize5":"99",
+    "prize6_1":"57",
+    "prize6_2":"48",
+    "prize6_3":"28",
+    "prize7":"32",
+    "prize8":"71"
   }
 ]
