@@ -25006,5 +25006,29 @@
     "prize6_3":"0517",
     "prize7":"224",
     "prize8":"00"
+  },
+  {
+    "region":"xsmt",
+    "province":"Khánh Hòa",
+    "province_slug":"khanh-hoa",
+    "date":"2026-12-23",
+    "special":"802372",
+    "prize1":"91431",
+    "prize2":"73087",
+    "prize3_1":"14751",
+    "prize3_2":"65014",
+    "prize4_1":"76254",
+    "prize4_2":"63987",
+    "prize4_3":"56812",
+    "prize4_4":"23381",
+    "prize4_5":"46402",
+    "prize4_6":"53427",
+    "prize4_7":"55522",
+    "prize5":"7489",
+    "prize6_1":"7160",
+    "prize6_2":"1836",
+    "prize6_3":"6702",
+    "prize7":"257",
+    "prize8":"28"
   }
 ]
