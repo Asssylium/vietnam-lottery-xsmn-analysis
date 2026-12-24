@@ -12190,5 +12190,29 @@
     "prize6_3":"72",
     "prize7":"02",
     "prize8":"45"
+  },
+  {
+    "region":"xsmn",
+    "province":"An Giang",
+    "province_slug":"an-giang",
+    "date":"2026-12-24",
+    "special":"92",
+    "prize1":"05",
+    "prize2":"73",
+    "prize3_1":"10",
+    "prize3_2":"19",
+    "prize4_1":"51",
+    "prize4_2":"32",
+    "prize4_3":"35",
+    "prize4_4":"03",
+    "prize4_5":"65",
+    "prize4_6":"17",
+    "prize4_7":"03",
+    "prize5":"65",
+    "prize6_1":"65",
+    "prize6_2":"42",
+    "prize6_3":"28",
+    "prize7":"65",
+    "prize8":"61"
   }
 ]
