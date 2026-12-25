@@ -12190,5 +12190,29 @@
     "prize6_3":"9570",
     "prize7":"762",
     "prize8":"17"
+  },
+  {
+    "region":"xsmn",
+    "province":"Bình Dương",
+    "province_slug":"binh-duong",
+    "date":"2026-12-25",
+    "special":"421825",
+    "prize1":"68573",
+    "prize2":"45319",
+    "prize3_1":"57009",
+    "prize3_2":"91338",
+    "prize4_1":"44089",
+    "prize4_2":"63920",
+    "prize4_3":"81986",
+    "prize4_4":"83996",
+    "prize4_5":"30878",
+    "prize4_6":"99354",
+    "prize4_7":"99148",
+    "prize5":"3523",
+    "prize6_1":"8215",
+    "prize6_2":"2663",
+    "prize6_3":"4323",
+    "prize7":"661",
+    "prize8":"68"
   }
 ]

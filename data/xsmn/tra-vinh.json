@@ -12190,5 +12190,29 @@
     "prize6_3":"2682",
     "prize7":"679",
     "prize8":"47"
+  },
+  {
+    "region":"xsmn",
+    "province":"Trà Vinh",
+    "province_slug":"tra-vinh",
+    "date":"2026-12-25",
+    "special":"505840",
+    "prize1":"01563",
+    "prize2":"67169",
+    "prize3_1":"99730",
+    "prize3_2":"76182",
+    "prize4_1":"80475",
+    "prize4_2":"18738",
+    "prize4_3":"40603",
+    "prize4_4":"01711",
+    "prize4_5":"50896",
+    "prize4_6":"81663",
+    "prize4_7":"61299",
+    "prize5":"5587",
+    "prize6_1":"6218",
+    "prize6_2":"8268",
+    "prize6_3":"4720",
+    "prize7":"398",
+    "prize8":"58"
   }
 ]
