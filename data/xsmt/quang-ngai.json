@@ -12502,5 +12502,29 @@
     "prize6_3":"6643",
     "prize7":"566",
     "prize8":"06"
+  },
+  {
+    "region":"xsmt",
+    "province":"Quảng Ngãi",
+    "province_slug":"quang-ngai",
+    "date":"2026-12-26",
+    "special":"100870",
+    "prize1":"35855",
+    "prize2":"44443",
+    "prize3_1":"57875",
+    "prize3_2":"48406",
+    "prize4_1":"65703",
+    "prize4_2":"70489",
+    "prize4_3":"63996",
+    "prize4_4":"82401",
+    "prize4_5":"24424",
+    "prize4_6":"40603",
+    "prize4_7":"09804",
+    "prize5":"7409",
+    "prize6_1":"9500",
+    "prize6_2":"1492",
+    "prize6_3":"3655",
+    "prize7":"445",
+    "prize8":"91"
   }
 ]
