@@ -12190,5 +12190,29 @@
     "prize6_3":"63",
     "prize7":"74",
     "prize8":"80"
+  },
+  {
+    "region":"xsmn",
+    "province":"Kiên Giang",
+    "province_slug":"kien-giang",
+    "date":"2026-12-27",
+    "special":"90",
+    "prize1":"67",
+    "prize2":"59",
+    "prize3_1":"68",
+    "prize3_2":"44",
+    "prize4_1":"67",
+    "prize4_2":"35",
+    "prize4_3":"03",
+    "prize4_4":"24",
+    "prize4_5":"70",
+    "prize4_6":"14",
+    "prize4_7":"60",
+    "prize5":"76",
+    "prize6_1":"63",
+    "prize6_2":"35",
+    "prize6_3":"08",
+    "prize7":"87",
+    "prize8":"88"
   }
 ]

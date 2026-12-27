@@ -12190,5 +12190,29 @@
     "prize6_3":"95",
     "prize7":"13",
     "prize8":"66"
+  },
+  {
+    "region":"xsmn",
+    "province":"Đà Lạt",
+    "province_slug":"da-lat",
+    "date":"2026-12-27",
+    "special":"87",
+    "prize1":"71",
+    "prize2":"15",
+    "prize3_1":"03",
+    "prize3_2":"49",
+    "prize4_1":"88",
+    "prize4_2":"59",
+    "prize4_3":"10",
+    "prize4_4":"73",
+    "prize4_5":"02",
+    "prize4_6":"56",
+    "prize4_7":"58",
+    "prize5":"83",
+    "prize6_1":"13",
+    "prize6_2":"87",
+    "prize6_3":"62",
+    "prize7":"89",
+    "prize8":"40"
   }
 ]
