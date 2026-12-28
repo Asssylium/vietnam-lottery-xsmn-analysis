@@ -18814,5 +18814,29 @@
     "prize6_3":"52",
     "prize7":"49",
     "prize8":"66"
+  },
+  {
+    "region":"xsmt",
+    "province":"Huế",
+    "province_slug":"hue",
+    "date":"2026-12-28",
+    "special":"26",
+    "prize1":"25",
+    "prize2":"92",
+    "prize3_1":"96",
+    "prize3_2":"00",
+    "prize4_1":"61",
+    "prize4_2":"28",
+    "prize4_3":"15",
+    "prize4_4":"45",
+    "prize4_5":"72",
+    "prize4_6":"04",
+    "prize4_7":"22",
+    "prize5":"54",
+    "prize6_1":"07",
+    "prize6_2":"07",
+    "prize6_3":"67",
+    "prize7":"64",
+    "prize8":"18"
   }
 ]

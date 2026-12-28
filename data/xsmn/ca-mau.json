@@ -12190,5 +12190,29 @@
     "prize6_3":"9491",
     "prize7":"077",
     "prize8":"19"
+  },
+  {
+    "region":"xsmn",
+    "province":"Cà Mau",
+    "province_slug":"ca-mau",
+    "date":"2026-12-28",
+    "special":"406751",
+    "prize1":"66868",
+    "prize2":"02489",
+    "prize3_1":"00835",
+    "prize3_2":"84191",
+    "prize4_1":"93232",
+    "prize4_2":"77029",
+    "prize4_3":"75995",
+    "prize4_4":"72123",
+    "prize4_5":"07969",
+    "prize4_6":"70289",
+    "prize4_7":"86522",
+    "prize5":"6572",
+    "prize6_1":"8788",
+    "prize6_2":"6542",
+    "prize6_3":"9914",
+    "prize7":"794",
+    "prize8":"16"
   }
 ]
