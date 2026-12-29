@@ -12574,5 +12574,29 @@
     "prize6_3":"08",
     "prize7":"38",
     "prize8":"56"
+  },
+  {
+    "region":"xsmt",
+    "province":"Quảng Nam",
+    "province_slug":"quang-nam",
+    "date":"2026-12-29",
+    "special":"52",
+    "prize1":"18",
+    "prize2":"76",
+    "prize3_1":"32",
+    "prize3_2":"78",
+    "prize4_1":"70",
+    "prize4_2":"29",
+    "prize4_3":"35",
+    "prize4_4":"49",
+    "prize4_5":"86",
+    "prize4_6":"32",
+    "prize4_7":"02",
+    "prize5":"36",
+    "prize6_1":"84",
+    "prize6_2":"31",
+    "prize6_3":"33",
+    "prize7":"19",
+    "prize8":"31"
   }
 ]
