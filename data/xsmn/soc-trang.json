@@ -12190,5 +12190,29 @@
     "prize6_3":"6564",
     "prize7":"296",
     "prize8":"65"
+  },
+  {
+    "region":"xsmn",
+    "province":"Sóc Trăng",
+    "province_slug":"soc-trang",
+    "date":"2026-12-30",
+    "special":"244630",
+    "prize1":"70517",
+    "prize2":"14502",
+    "prize3_1":"25309",
+    "prize3_2":"16134",
+    "prize4_1":"53698",
+    "prize4_2":"51691",
+    "prize4_3":"42154",
+    "prize4_4":"40262",
+    "prize4_5":"48102",
+    "prize4_6":"41342",
+    "prize4_7":"97224",
+    "prize5":"9733",
+    "prize6_1":"1146",
+    "prize6_2":"7693",
+    "prize6_3":"4823",
+    "prize7":"283",
+    "prize8":"56"
   }
 ]

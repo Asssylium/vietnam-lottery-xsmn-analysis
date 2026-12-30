@@ -12190,5 +12190,29 @@
     "prize6_3":"6290",
     "prize7":"635",
     "prize8":"58"
+  },
+  {
+    "region":"xsmn",
+    "province":"Đồng Nai",
+    "province_slug":"dong-nai",
+    "date":"2026-12-30",
+    "special":"869397",
+    "prize1":"33150",
+    "prize2":"63524",
+    "prize3_1":"06507",
+    "prize3_2":"66717",
+    "prize4_1":"86333",
+    "prize4_2":"21156",
+    "prize4_3":"73372",
+    "prize4_4":"36359",
+    "prize4_5":"33501",
+    "prize4_6":"40581",
+    "prize4_7":"63929",
+    "prize5":"3542",
+    "prize6_1":"6480",
+    "prize6_2":"5504",
+    "prize6_3":"0534",
+    "prize7":"857",
+    "prize8":"21"
   }
 ]
