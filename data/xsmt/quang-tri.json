@@ -12574,5 +12574,29 @@
     "prize6_3":"4888",
     "prize7":"113",
     "prize8":"86"
+  },
+  {
+    "region":"xsmt",
+    "province":"Quảng Trị",
+    "province_slug":"quang-tri",
+    "date":"2026-12-31",
+    "special":"929165",
+    "prize1":"05123",
+    "prize2":"39982",
+    "prize3_1":"05717",
+    "prize3_2":"83905",
+    "prize4_1":"07809",
+    "prize4_2":"80091",
+    "prize4_3":"80442",
+    "prize4_4":"68305",
+    "prize4_5":"33985",
+    "prize4_6":"51381",
+    "prize4_7":"78562",
+    "prize5":"7368",
+    "prize6_1":"7996",
+    "prize6_2":"8675",
+    "prize6_3":"2605",
+    "prize7":"713",
+    "prize8":"27"
   }
 ]
