@@ -12214,5 +12214,29 @@
     "prize6_3":"7520",
     "prize7":"732",
     "prize8":"44"
+  },
+  {
+    "region":"xsmn",
+    "province":"Vĩnh Long",
+    "province_slug":"vinh-long",
+    "date":"2027-01-01",
+    "special":"474344",
+    "prize1":"96700",
+    "prize2":"98370",
+    "prize3_1":"40559",
+    "prize3_2":"47006",
+    "prize4_1":"27418",
+    "prize4_2":"57411",
+    "prize4_3":"62113",
+    "prize4_4":"59615",
+    "prize4_5":"17597",
+    "prize4_6":"06913",
+    "prize4_7":"14626",
+    "prize5":"7948",
+    "prize6_1":"1864",
+    "prize6_2":"9778",
+    "prize6_3":"2921",
+    "prize7":"797",
+    "prize8":"46"
   }
 ]
